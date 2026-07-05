@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arunachala Eswaran — Software Developer</title>
+<meta name="description" content="Portfolio of Arunachala Eswaran — Aspiring Full-Stack Developer skilled in Java, Spring Boot, Hibernate and MySQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- custom cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- aurora gradient background -->
+<div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+<div class="noise"></div>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="#top" class="logo"><span class="logo-mark">AE</span>Arunachala<span class="logo-dim">Eswaran</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#skills" data-nav>Skills</a>
+      <a href="#projects" data-nav>Projects</a>
+      <a href="#experience" data-nav>Experience</a>
+      <a href="#certificates" data-nav>Certificates</a>
+      <a href="#contact" data-nav>Contact</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-cta magnetic" href="images/resume.pdf" target="_blank" rel="noopener">
+        <span>Résumé</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-spotlight" id="heroSpotlight" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow-row reveal-up">
+          <div class="eyebrow glass">
+            <span class="pulse-dot"></span>
+            <span class="mono">B.Sc. Computer Science &middot; Thoothukudi, India</span>
+          </div>
+          <div class="profile-chip glass">
+            <img src="images/resume.pic.png" alt="Arunachala Eswaran">
+            <div>
+              <div class="p-name">Arunachala Eswaran</div>
+              <div class="p-role">Full-Stack Developer</div>
+            </div>
+          </div>
+        </div>
+        <h1>
+          Turning ideas into<br>
+          <span class="typewriter-line">
+            <span class="type-target mono" id="typeTarget" aria-live="polite"></span><span class="type-cursor-bar" id="typeCursor"></span>
+          </span>
+        </h1>
+        <p class="lead reveal-up d2">
+          Aspiring Software Developer with hands-on experience in Java, Spring Boot, Hibernate and MySQL —
+          from a full-stack internship to self-built projects that go from database schema to working UI.
+        </p>
+        <div class="hero-actions reveal-up d3">
+          <a class="btn btn-primary magnetic" href="images/resume.pdf" target="_blank" rel="noopener">
+            <span>View Résumé</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats reveal-up d4">
+          <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Live Projects</span></div>
+          <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">Certifications</span></div>
+          <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Internship</span></div>
+        </div>
+      </div>
+
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal-up">
+        <span class="sec-tag mono">01 &nbsp;·&nbsp; About</span>
+        <h2 class="sec-title">Where code meets structure.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-up d1">
+          <p>I'm a B.Sc. Computer Science graduate <span class="hl">(2023–2026, Kamaraj College of Arts and Science, CGPA 7.25)</span> who spent an internship turning classroom knowledge into a working full-stack application. I'm most comfortable where backend logic meets the database — designing schemas, wiring up authentication, and making sure the data model holds up under real use.</p>
+          <p>I'm looking for an entry-level Software Developer / Full-Stack Developer role where I can keep building scalable applications and keep learning — right now that includes exploring AI-assisted development tools alongside the fundamentals.</p>
+          <ul class="strengths">
+            <li class="reveal-up"><span class="idx mono">01</span> Quick learner, motivated to gain industry experience</li>
+            <li class="reveal-up"><span class="idx mono">02</span> Strong interest in software development and web technologies</li>
+            <li class="reveal-up"><span class="idx mono">03</span> Good communication and problem-solving skills</li>
+          </ul>
+        </div>
+        <div class="about-side reveal-up d2">
+          <div class="side-card glass">
+            <h4 class="mono side-title">LANGUAGES</h4>
+            <div class="lang-row">
+              <span>Tamil</span>
+              <div class="bar"><span style="--w:100%"></span></div>
+            </div>
+            <div class="lang-row">
+              <span>English</span>
+              <div class="bar"><span style="--w:85%"></span></div>
+            </div>
+          </div>
+          <div class="side-card glass">
+            <h4 class="mono side-title">EDUCATION</h4>
+            <p class="side-text"><strong>B.Sc. Computer Science</strong><br>Kamaraj College of Arts and Science<br>2023 – 2026 &middot; CGPA 7.25</p>
+          </div>
+          <div class="side-card glass">
+            <h4 class="mono side-title">INTERNSHIP CREDENTIAL</h4>
+            <p class="side-text"><strong>Full Stack Developer Intern</strong><br>Postulate Private Limited &middot; May – Jun 2025</p>
+            <a class="cert-mini" href="images/intern.pdf" target="_blank" rel="noopener">
+              View certificate
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal-up">
+        <span class="sec-tag mono">02 &nbsp;·&nbsp; Skills</span>
+        <h2 class="sec-title">Tools I reach for.</h2>
+      </div>
+      <div class="skills-groups">
+        <div class="skill-card glass reveal-up d1">
+          <h4>Backend &amp; Data</h4>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Java</span><span>Proficient</span></div>
+            <div class="skill-bar"><span style="--w:88%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Spring Boot</span><span>Proficient</span></div>
+            <div class="skill-bar"><span style="--w:80%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Hibernate</span><span>Working</span></div>
+            <div class="skill-bar"><span style="--w:72%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>MySQL</span><span>Proficient</span></div>
+            <div class="skill-bar"><span style="--w:85%"></span></div>
+          </div>
+        </div>
+        <div class="skill-card glass reveal-up d2">
+          <h4>Frontend &amp; Languages</h4>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>HTML / CSS</span><span>Proficient</span></div>
+            <div class="skill-bar"><span style="--w:86%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>JavaScript</span><span>Working</span></div>
+            <div class="skill-bar"><span style="--w:75%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Python</span><span>Working</span></div>
+            <div class="skill-bar"><span style="--w:70%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Apache Maven</span><span>Familiar</span></div>
+            <div class="skill-bar"><span style="--w:65%"></span></div>
+          </div>
+        </div>
+        <div class="skill-card glass reveal-up d3">
+          <h4>Working style</h4>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Team Leadership</span><span>Strong</span></div>
+            <div class="skill-bar"><span style="--w:80%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Communication</span><span>Strong</span></div>
+            <div class="skill-bar"><span style="--w:82%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Problem Solving</span><span>Strong</span></div>
+            <div class="skill-bar"><span style="--w:84%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-top"><span>Fast Learning</span><span>Strong</span></div>
+            <div class="skill-bar"><span style="--w:90%"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-tags reveal-up d4">
+        <span class="skill-pill">Java</span>
+        <span class="skill-pill">Spring Boot</span>
+        <span class="skill-pill">Hibernate</span>
+        <span class="skill-pill">MySQL</span>
+        <span class="skill-pill">Python</span>
+        <span class="skill-pill">HTML / CSS</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">Apache Maven</span>
+        <span class="skill-pill">Team Leadership</span>
+        <span class="skill-pill">Communication</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal-up">
+        <span class="sec-tag mono">03 &nbsp;·&nbsp; Projects</span>
+        <h2 class="sec-title">Two builds, start to finish — schema to screen.</h2>
+      </div>
+      <div class="projects">
+
+        <article class="schema-card glass tilt reveal-up d1">
+          <div class="schema-top">
+            <div>
+              <div class="tbl mono">TABLE — student_performance_tracker</div>
+              <h3>Student Performance Tracker</h3>
+            </div>
+            <div class="period mono">Mar 2026</div>
+          </div>
+          <div class="schema-stack">
+            <span class="stack-chip">HTML</span><span class="stack-chip">CSS</span>
+            <span class="stack-chip">Python</span><span class="stack-chip">MySQL</span>
+          </div>
+          <div class="schema-fields">
+            <div class="field-row"><span class="key-icon mono">PK</span><span>Full-stack web app to manage and track student academic performance, attendance, and marks — Python backend, MySQL storage.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Role-based authentication with separate login access for students and admins via registered email and password.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Student dashboard for securely viewing personal attendance, performance, and marks.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Admin panel with full control to add, remove, and manage student records.</span></div>
+            <div class="field-row"><span class="key-icon mono">IX</span><span>Database schema structured in MySQL to efficiently handle student data, attendance logs, and performance metrics.</span></div>
+          </div>
+        </article>
+
+        <article class="schema-card glass tilt reveal-up d2">
+          <div class="schema-top">
+            <div>
+              <div class="tbl mono">TABLE — personal_portfolio_site</div>
+              <h3>Personal Portfolio Website</h3>
+            </div>
+            <div class="period mono">May 2026</div>
+          </div>
+          <div class="schema-stack">
+            <span class="stack-chip">HTML</span><span class="stack-chip">CSS</span>
+            <span class="stack-chip">JavaScript</span>
+          </div>
+          <div class="schema-fields">
+            <div class="field-row"><span class="key-icon mono">PK</span><span>Responsive personal portfolio site to showcase skills, certifications, and professional profiles.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Interactive UI elements built with JavaScript to enhance navigation and user experience.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Dedicated section presenting earned certifications in an organized, credential-ready format.</span></div>
+            <div class="field-row"><span class="key-icon mono">FK</span><span>Direct links to LinkedIn and GitHub for quick recruiter and employer access.</span></div>
+            <div class="field-row"><span class="key-icon mono">IX</span><span>Glassmorphism UI with an aurora gradient backdrop, custom cursor, and scroll-driven motion — this page.</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal-up">
+        <span class="sec-tag mono">04 &nbsp;·&nbsp; Experience</span>
+        <h2 class="sec-title">Where the skills came from.</h2>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal-up d1">
+          <div class="t-period mono">MAY 2025 – JUN 2025</div>
+          <h4>Full Stack Developer Intern</h4>
+          <div class="org">Postulate Private Limited</div>
+          <ul>
+            <li>Completed internship training in full-stack web development.</li>
+            <li>Gained hands-on experience in real-world project development.</li>
+          </ul>
+          <a class="t-cert-link" href="images/intern.pdf" target="_blank" rel="noopener">
+            View internship certificate
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="t-item reveal-up d2">
+          <div class="t-period mono">JUN 2023 – MAY 2026</div>
+          <h4>B.Sc. Computer Science</h4>
+          <div class="org">Kamaraj College of Arts and Science, Thoothukudi &middot; CGPA 7.25</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <div class="wrap">
+      <div class="sec-head reveal-up">
+        <span class="sec-tag mono">05 &nbsp;·&nbsp; Certificates</span>
+        <h2 class="sec-title">Credentials on record.</h2>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card glass reveal-up d1">
+          <div class="cert-head">
+            <span class="cert-badge">IS</span>
+            <span class="issuer">Infosys Springboard</span>
+          </div>
+          <ul>
+            <li><span>Java SE 8 Features</span><a class="cert-view" href="images/info4.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Hibernate Framework – Basics</span><a class="cert-view" href="images/info2.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Apache Maven</span><a class="cert-view" href="images/info5.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Spring 5 Basics with Spring Boot</span><a class="cert-view" href="images/info3.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Object-Oriented Programming using Python</span><a class="cert-view" href="images/info1.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Foundation of Coding with Python</span><a class="cert-view" href="images/nminfo.pdf" target="_blank" rel="noopener">View</a></li>
+          </ul>
+        </div>
+
+        <div class="cert-card glass reveal-up d2">
+          <div class="cert-head">
+            <span class="cert-badge">NM</span>
+            <span class="issuer">Naan Mudhalvan</span>
+          </div>
+          <ul>
+            <li><span>CIEL Skills and Careers (Employability Skills)</span><a class="cert-view" href="images/nm1.pdf" target="_blank" rel="noopener">View</a></li>
+            <li><span>Java Spring Network &amp; Foundation of Coding (Infosys Springboard)</span><a class="cert-view" href="images/nminfo.pdf" target="_blank" rel="noopener">View</a></li>
+          </ul>
+        </div>
+
+        <div class="cert-card glass reveal-up d3">
+          <div class="cert-head">
+            <span class="cert-badge">AT</span>
+            <span class="issuer">AdroIT Technologies</span>
+          </div>
+          <ul>
+            <li><span>Oracle Application Development</span><a class="cert-view" href="images/adroit.pdf" target="_blank" rel="noopener">View</a></li>
+          </ul>
+        </div>
+
+        <div class="cert-card glass reveal-up d4">
+          <div class="cert-head">
+            <span class="cert-badge">CB</span>
+            <span class="issuer">Cambridge</span>
+          </div>
+          <ul>
+            <li><span>English Language Communication</span><a class="cert-view" href="images/cambridge.pdf" target="_blank" rel="noopener">View</a></li>
+          </ul>
+        </div>
+
+        <div class="cert-card glass reveal-up d1">
+          <div class="cert-head">
+            <span class="cert-badge">PP</span>
+            <span class="issuer">Postulate Private Limited</span>
+          </div>
+          <ul>
+            <li><span>Full Stack Developer — Internship Completion</span><a class="cert-view" href="images/intern.pdf" target="_blank" rel="noopener">View</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="contact-panel glass reveal-up">
+        <span class="sec-tag mono">06 &nbsp;·&nbsp; Contact</span>
+        <h2>Let's build something together.</h2>
+        <p>Open to entry-level Software Developer and Full-Stack Developer roles. Reach out directly or connect on LinkedIn / GitHub.</p>
+        <div class="contact-row">
+          <a href="mailto:eswaranuk001@gmail.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4V4z" stroke="currentColor" stroke-width="2"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="2"/></svg>
+            eswaranuk001@gmail.com
+          </a>
+          <a href="tel:+917639240479">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2"/></svg>
+            +91 76392 40479
+          </a>
+          <a href="https://www.linkedin.com/in/arunachala-eswaran" target="_blank">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" stroke="currentColor" stroke-width="2"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/eswarannn" target="_blank">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span class="mono">© 2026 Arunachala Eswaran</span>
+    <span class="mono">Thoothukudi, Tamil Nadu, India</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Scroll to top">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
